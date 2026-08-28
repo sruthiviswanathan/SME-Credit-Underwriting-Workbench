@@ -1,0 +1,6 @@
+{
+  "name": "SME Credit Underwriting Workbench",
+  "description": "An end-to-end SME credit underwriting workbench featuring deterministic policy evaluation, role-based authorization (RBAC), AI-assisted evidence extraction with 100% traceability, grounded memo drafting, and immutable audit logging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
